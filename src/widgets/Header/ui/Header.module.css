@@ -1,0 +1,102 @@
+.inner {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 24px;
+}
+
+.logo {
+  display: flex;
+  align-items: center;
+
+  text-decoration: none;
+}
+
+.nav {
+  display: flex;
+  gap: 32px;
+  flex-grow: 1;
+  margin-left: 40px;
+}
+
+.link {
+  color: #191919;
+  font-weight: 500;
+  text-decoration: none;
+
+  transition: color 0.3s;
+}
+
+.link:hover {
+  color: #6a0bff;
+}
+
+.actions {
+  display: flex;
+  align-items: center;
+  gap: 20px;
+}
+
+.login {
+  color: #6a0bff;
+  font-weight: 600;
+  text-decoration: none;
+
+  transition: color 0.2s;
+}
+
+@media (max-width: 900px) {
+  .inner {
+    flex-direction: column;
+    align-items: stretch;
+    gap: 16px;
+    padding: 12px 0;
+  }
+
+  .logo {
+    justify-content: center;
+    margin-bottom: 8px;
+  }
+
+  .nav {
+    justify-content: center;
+    margin: 0 0 8px 0;
+    gap: 20px;
+  }
+
+  .actions {
+    justify-content: center;
+    gap: 12px;
+  }
+}
+
+@media (max-width: 600px) {
+  .inner {
+    gap: 8px;
+    padding: 8px 0;
+  }
+
+  .nav {
+    flex-direction: column;
+    align-items: center;
+    gap: 8px;
+  }
+
+  .actions {
+    flex-direction: column;
+    gap: 8px;
+    align-items: center;
+  }
+
+  .login {
+    width: auto;
+    text-align: center;
+    padding: 8px 0;
+  }
+
+  :global(.actions button) {
+    width: auto;
+    min-width: 140px;
+    align-self: center;
+  }
+}

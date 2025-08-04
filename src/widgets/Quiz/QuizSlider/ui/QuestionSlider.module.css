@@ -1,0 +1,9 @@
+.inner {
+  display: flex;
+  flex-direction: column;
+  width: 100%;
+  max-width: 1180px;
+  margin: 0 auto;
+  min-height: 358px;
+  gap: 24px;
+}

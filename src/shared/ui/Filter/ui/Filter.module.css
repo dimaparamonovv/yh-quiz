@@ -1,0 +1,16 @@
+.list {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+
+  max-width: 619px;
+  width: 100%;
+}
+
+.title {
+  margin-bottom: 8px;
+
+  font-size: 14px;
+  font-weight: 400;
+  color: #474747;
+}

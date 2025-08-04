@@ -1,0 +1,16 @@
+.button {
+  background-color: transparent;
+  border-radius: 12px;
+}
+
+.button:hover {
+  background-color: #f8f8f8;
+}
+
+.button:hover span {
+  color: #6a0bff;
+}
+
+.button:hover path {
+  fill: #6a0bff;
+}

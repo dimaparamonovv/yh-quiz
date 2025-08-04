@@ -1,0 +1,28 @@
+body {
+  min-height: 100vh;
+
+  font-family: "Manrope", sans-serif;
+  font-size: 16px;
+  font-weight: 500;
+  background-color: #f4f4f4;
+  overflow-y: scroll;
+}
+
+.container {
+  width: 100%;
+  max-width: 1216px;
+  padding: 24px 30px;
+  margin-inline: auto;
+}
+
+@media (max-width: 768px) {
+  .container {
+    padding-block: 20px;
+  }
+}
+
+@media (max-width: 480px) {
+  .container {
+    padding-inline: 16px;
+  }
+}

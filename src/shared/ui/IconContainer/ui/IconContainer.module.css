@@ -1,0 +1,8 @@
+.iconContainer {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+
+  cursor: pointer;
+  aspect-ratio: 1;
+}

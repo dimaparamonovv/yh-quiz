@@ -1,0 +1,26 @@
+.text {
+  font-family: "Manrope", sans-serif;
+  white-space: pre-wrap;
+}
+
+.text p {
+  font-weight: 500;
+  line-height: 140%;
+}
+
+.text code {
+  padding: 1.5px 5px;
+
+  border-radius: 12px;
+}
+
+.text pre {
+  max-width: 100%;
+  padding: 1rem;
+  box-sizing: border-box;
+
+  overflow-x: auto;
+  border-radius: 8px;
+  background-color: #f8f8f8;
+  white-space: break-spaces;
+}

@@ -1,0 +1,18 @@
+.wrapper {
+  padding: 10px 12px;
+  width: fit-content;
+
+  font-weight: 500;
+  border-radius: 12px;
+  color: #474747;
+  pointer-events: none;
+}
+
+.active {
+  background-color: #f8f8f8;
+  color: #6a0bff;
+
+  path {
+    fill: #6a0bff;
+  }
+}

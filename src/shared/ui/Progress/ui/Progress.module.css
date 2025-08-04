@@ -1,0 +1,42 @@
+.wrapper {
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+}
+
+.topRow {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+
+.title {
+  font-size: 20px;
+  font-weight: 400;
+  color: #191919;
+}
+
+.count {
+  margin-left: auto;
+
+  font-size: 14px;
+  font-weight: 500;
+  color: #757575;
+}
+
+.progress {
+  width: 100%;
+  margin-top: 8px;
+  height: 5px;
+  border-radius: 5px;
+}
+
+.progress::-webkit-progress-bar {
+  border-radius: 5px;
+  background-color: #e1ceff;
+}
+
+.progress::-webkit-progress-value {
+  border-radius: 5px;
+  background-color: #6a0bff;
+}

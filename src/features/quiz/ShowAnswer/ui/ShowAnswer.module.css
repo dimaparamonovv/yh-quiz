@@ -1,0 +1,11 @@
+.wraper {
+  cursor: pointer;
+  width: fit-content;
+}
+
+.title {
+  color: #6a0bff;
+  font-weight: 400;
+  font-size: 14px;
+  line-height: 1.2;
+}

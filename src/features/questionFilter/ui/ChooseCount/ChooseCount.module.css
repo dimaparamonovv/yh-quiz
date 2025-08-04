@@ -1,0 +1,17 @@
+.chooseCount {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.title {
+  margin-bottom: 4px;
+  font-weight: 400;
+  color: #474747;
+  font-size: 14px;
+  line-height: 1;
+}
+
+.counter {
+  height: 42px;
+}

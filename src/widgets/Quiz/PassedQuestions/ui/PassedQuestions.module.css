@@ -1,0 +1,20 @@
+.title {
+  margin-bottom: 34px;
+
+  text-align: center;
+
+  font-size: 20px;
+  font-weight: 500;
+  color: #191919;
+}
+
+.list {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 20px 38px;
+}
+
+.button {
+  margin-top: 36px;
+  margin-left: auto;
+}

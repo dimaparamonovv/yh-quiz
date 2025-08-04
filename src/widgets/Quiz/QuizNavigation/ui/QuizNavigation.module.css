@@ -1,0 +1,24 @@
+.wrapper {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  padding: 0 0 24px 5px;
+  font-size: 17px;
+  font-weight: 500;
+  color: #7a7a98;
+}
+
+.wrapper svg {
+  cursor: pointer;
+  color: #6a0bff;
+  width: 24px;
+  height: 24px;
+  margin-right: 8px;
+  flex-shrink: 0;
+  transition: color 0.18s;
+  vertical-align: middle;
+}
+
+.wrapper svg:hover {
+  color: #4206b4;
+}

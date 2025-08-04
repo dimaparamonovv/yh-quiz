@@ -1,0 +1,49 @@
+.grid {
+  display: grid;
+  grid-template-columns: 480px 1fr;
+  gap: 0 32px;
+  align-items: stretch;
+  width: 100%;
+  min-height: 358px;
+  margin-bottom: 48px;
+}
+
+.left {
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  background: #fff;
+  padding: 16px 0 16px 16px;
+  min-height: 358px;
+}
+
+.title {
+  display: list-item;
+  margin-bottom: 16px;
+
+  font-size: 20px;
+  font-weight: 500;
+  color: #19191c;
+  line-height: 1.2;
+  letter-spacing: -0.01em;
+}
+
+.title::marker {
+  color: #6a0bff;
+  font-size: 22px;
+}
+
+.right {
+  display: flex;
+  align-items: center;
+  justify-content: flex-end;
+  min-width: 400px;
+  min-height: 358px;
+}
+
+.image {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  border-radius: 24px;
+}
